@@ -54,12 +54,13 @@ Limitations :
 
 
 ####Issues & Bug Fixes:
- |ID |Description| Status|
-| ------------- |-------------| :-------------:|
+|ID |Description| Status|
+| ------------- |-------------| -------------|
 |88 |Reuse the progress bar in Eclipse IDE|Closed|
 |93 |Implement Junit Test cases to improve code coverage|In Progress|
-|94 |Integration of new Blame Logic - Test repository |Closed|
+|94 |Integration of new Blame Logic  Test repository |Closed|
 |98| Impact Percentage taking long time to compute |Opened|
 |97| Requirements display order is wrong  |Opened|
 |95| Impact of requirement on file is wrong  |Opened|
 |90| Action called twice implement handler |Opened|
+
