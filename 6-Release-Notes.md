@@ -55,7 +55,7 @@ Limitations :
 
 ####Issues & Bug Fixes:
  |ID |Description| Status|
-| ------------- |:-------------:| :-------------:|
+| ------------- |:-------------| :-------------:|
 |88 |Reuse the progress bar in Eclipse IDE|Closed|
 |93 |Implement Junit Test cases to improve code coverage|In Progress|
 |94 |Integration of new Blame Logic - Test repository |Closed|
